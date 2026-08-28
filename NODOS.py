@@ -63,7 +63,7 @@ class Linked_list:
 new_list = Linked_list()
  
 while True:
-    print("\n---Nuevo menu---")
+    print("\n---mlp titulo (ya lo edite 29 veces)---")
     print("1. Insertar cancion")
     print("2. Buscar cancion")
     print("3. Mostrar canciones")
